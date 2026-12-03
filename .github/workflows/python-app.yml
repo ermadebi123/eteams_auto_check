@@ -3,7 +3,7 @@ name: Python application
 on:
   schedule:
     - cron: '45 23 * * 0-4'   # 北京 07:45 上午签到
-    - cron: '45 3 * * 1-5'    # 北京 11:45 上午签退
+    - cron: '2 4 * * 1-5'     # 北京 12:02 上午签退
     - cron: '50 5 * * 1-5'    # 北京 13:50 下午签到
     - cron: '5 10 * * 1-5'    # 北京 18:05 下午签退
   workflow_dispatch:
